@@ -1,0 +1,15 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# Frontend
+web/app/node_modules/
+web/app/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

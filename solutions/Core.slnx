@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../core/src/SemanticChain.Application/SemanticChain.Application.csproj" />
+  <Project Path="../core/src/SemanticChain.Core/SemanticChain.Core.csproj" />
+  <Project Path="../core/src/SemanticChain.Infrastructure/SemanticChain.Infrastructure.csproj" />
+  <Project Path="../core/tests/SemanticChain.Tests/SemanticChain.Tests.csproj" />
+</Solution>

@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="../core/src/SemanticChain.Application/SemanticChain.Application.csproj" />
+  <Project Path="../core/src/SemanticChain.Core/SemanticChain.Core.csproj" />
+  <Project Path="../core/src/SemanticChain.Infrastructure/SemanticChain.Infrastructure.csproj" />
+  <Project Path="../data/src/SemanticChain.Data.Abstractions/SemanticChain.Data.Abstractions.csproj" />
+  <Project Path="../data/src/SemanticChain.Data.Model/SemanticChain.Data.Model.csproj" />
+  <Project Path="../data/src/SemanticChain.Data.Postgres/SemanticChain.Data.Postgres.csproj" />
+  <Project Path="../data/src/SemanticChain.Data.Migrations/SemanticChain.Data.Migrations.csproj" />
+  <Project Path="../services/management/Management.Application/Management.Application.csproj" />
+  <Project Path="../services/management/Management.Api/Management.Api.csproj" />
+  <Project Path="../services/management/Management.Tests/Management.Tests.csproj" />
+  <Project Path="../services/orchestrator-host/Orchestrator.Host/Orchestrator.Host.csproj" />
+</Solution>

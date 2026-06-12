@@ -1,0 +1,6 @@
+<Solution>
+	<Project Path="../data/src/SemanticChain.Data.Abstractions/SemanticChain.Data.Abstractions.csproj" />
+	<Project Path="../data/src/SemanticChain.Data.Model/SemanticChain.Data.Model.csproj" />
+	<Project Path="../data/src/SemanticChain.Data.Postgres/SemanticChain.Data.Postgres.csproj" />
+	<Project Path="../data/src/SemanticChain.Data.Migrations/SemanticChain.Data.Migrations.csproj" />
+</Solution>
